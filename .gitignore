@@ -1,0 +1,29 @@
+
+# Raw and processed datasets
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.log
+*_backup.py
